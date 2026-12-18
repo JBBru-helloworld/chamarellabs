@@ -9,6 +9,7 @@ import Company from "@/components/Company";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import { faq } from "@/content/faq";
+import { jsonLd } from "@/lib/site";
 import Footer from "@/components/Footer";
 
 const faqLd = {
@@ -20,7 +21,7 @@ const faqLd = {
 export default function Home() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqLd)} />
       <Nav />
       <main>
         <Hero />

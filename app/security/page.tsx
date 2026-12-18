@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import { breadcrumb, jsonLd } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Security and data handling | Chamarel Labs",
+  title: "Security and data handling",
   description:
     "How Chamarel Labs handles client data: masking before any model, Anthropic and OpenAI business APIs, human approval and a full audit log.",
   alternates: { canonical: "/security" },
@@ -39,6 +40,7 @@ const processors = [
 export default function Security() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumb("Security and data handling", "/security"))} />
       <Nav />
       <main>
         <section className="mx-auto max-w-7xl px-6 pt-40 pb-20 md:px-10 md:pt-48 md:pb-28">

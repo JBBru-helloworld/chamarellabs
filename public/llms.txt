@@ -1,0 +1,26 @@
+# Chamarel Labs
+
+> Chamarel Labs is a studio in Mauritius that builds safe, audited AI automation for regulated professional firms: Global Business management companies, fiduciaries, accounting and law firms. Client data is masked before any model sees it, every output is evaluated, a named person approves every action, and every step is logged.
+
+Backed by an AI engineering expert with a background in fintech. Contact: hello@chamarellabs.com
+
+## Services
+
+- AI Readiness Audit (two weeks): a register of AI use across the firm, a guardrail policy the DPO can adopt, and the three workflows most worth automating. Checked against the Data Protection Act 2017 and FSC guidance.
+- Workflow Pilot (four to six weeks): one workflow built end to end, such as KYC intake or document chasing, with masking, evaluation and human approval built in.
+- Care Plan (monthly): monitoring, re-run evaluations and updates as models change.
+
+Prices are agreed per engagement and are not published.
+
+## How client data is handled
+
+- Models: Anthropic (Claude) and OpenAI, through business APIs only. Neither trains on API data by default. Zero data retention is requested where the provider approves it.
+- Identifiers (names, passport numbers, NIC numbers, addresses, account numbers) are masked before any text reaches a model.
+- Processing happens outside Mauritius, mainly in the United States; each transfer is documented under the Data Protection Act 2017.
+
+## Pages
+
+- [Home](https://chamarellabs.com/): demos, safety layers, services, FAQ and contact
+- [Security and data handling](https://chamarellabs.com/security): the path a document takes, commitments, a sample audit log entry and every outside provider
+- [Privacy notice](https://chamarellabs.com/privacy)
+- [Terms of use](https://chamarellabs.com/terms)
