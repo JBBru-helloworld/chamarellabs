@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useRef } from "react";
 import {
   motion,
@@ -9,6 +8,7 @@ import {
   useTransform,
   type MotionValue,
 } from "motion/react";
+import WaterImage from "./WaterImage";
 import { FileText, ShieldCheck, EnvelopeSimple, ListChecks } from "@phosphor-icons/react";
 
 const cards = [
@@ -52,12 +52,13 @@ export default function ExpandingSky() {
       <div className="sticky top-0 h-screen min-h-[640px] overflow-hidden">
         <motion.div data-rm-static style={{ clipPath }} className="absolute inset-0 overflow-hidden">
           <motion.div data-rm-static style={{ scale }} className="absolute inset-0">
-            <Image
+            <WaterImage
               src="/images/hero/hero-sky.png"
               alt=""
               fill
               priority
               sizes="100vw"
+              focusY={0.65}
               className="object-cover object-[center_65%]"
             />
           </motion.div>
