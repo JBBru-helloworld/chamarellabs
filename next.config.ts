@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
       { source: "/ingest/:path*", destination: "https://eu.i.posthog.com/:path*" },
     ];
   },
+  // One address for search engines: www.chamarellabs.com sends visitors to chamarellabs.com.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.chamarellabs.com" }],
+        destination: "https://chamarellabs.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   skipTrailingSlashRedirect: true,
   turbopack: {
     root: process.cwd(),
