@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "motion/react";
 
 const layers = [
@@ -37,6 +38,9 @@ export default function Safety() {
             Like the coloured earths of Chamarel, each layer settles on the one beneath it. Together they make a
             workflow your compliance team can inspect, question and approve.
           </p>
+          <Link href="/security" className="mt-8 inline-block font-medium text-sky-700 underline decoration-sky-700/30 underline-offset-4 hover:decoration-sky-700">
+            Read how we handle your data
+          </Link>
         </div>
         <ol className="flex flex-col">
           {layers.map((l, i) => (
