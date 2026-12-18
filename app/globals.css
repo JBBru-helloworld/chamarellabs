@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-paper: #ffffff;
+  --color-mist: #f5f7fa;
+  --color-ink: #0a0b0d;
+  --color-ink-2: #4a5160;
+  --color-line: #e4e8ee;
+  --color-sky-100: #eaf5fd;
+  --color-sky-200: #d3ebfb;
+  --color-sky-300: #9fd3f7;
+  --color-sky-500: #3a9be0;
+  --color-sky-700: #0b5fb0;
+  --color-sky-900: #0a3d73;
+
+  --font-display: var(--font-gambetta), Georgia, serif;
+  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-float: 0 12px 40px -12px rgb(10 11 13 / 0.18);
+}
+
+@layer base {
+  html {
+    color: var(--color-ink);
+    background: var(--color-paper);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-sky-100); color: var(--color-ink); }
+  :focus-visible {
+    outline: 2px solid var(--color-sky-700);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  input, textarea { caret-color: var(--color-sky-700); }
+  a { text-underline-offset: 0.2em; }
+}
+
+@utility seam {
+  background: linear-gradient(90deg, #8c4a3a, #b5643f, #c98b4e, #9e7a5b, #6f6a8c, #4f6f8f, #7c5a7a);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  /* Scroll and reveal animations hold their final state. */
+  [data-rm-static] { opacity: 1 !important; transform: none !important; filter: none !important; clip-path: none !important; }
+  [data-rm-sky] { height: auto !important; }
+  [data-rm-sky] > div { position: relative !important; height: 90vh !important; }
+}
