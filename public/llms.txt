@@ -22,5 +22,12 @@ Prices are agreed per engagement and are not published.
 
 - [Home](https://chamarellabs.com/): demos, safety layers, services, FAQ and contact
 - [Security and data handling](https://chamarellabs.com/security): the path a document takes, commitments, a sample audit log entry and every outside provider
+- [Field notes](https://chamarellabs.com/blog): articles on AI, regulation and automation
+  - [What the 2027 DPO rules mean for your AI use](https://chamarellabs.com/blog/dpo-regulations-2027-ai)
+  - [Prompt injection: the risk hiding in client documents](https://chamarellabs.com/blog/prompt-injection-client-documents)
+  - [How companies are really using AI in 2026](https://chamarellabs.com/blog/how-companies-really-use-ai-2026)
+  - [AI inside your CRM: what actually works](https://chamarellabs.com/blog/ai-in-your-crm)
+  - [Nvidia, chips and why AI keeps getting cheaper](https://chamarellabs.com/blog/why-ai-is-getting-cheaper)
+  - [Recursive self-improvement, explained without the hype](https://chamarellabs.com/blog/recursive-self-improvement-explained)
 - [Privacy notice](https://chamarellabs.com/privacy)
 - [Terms of use](https://chamarellabs.com/terms)

@@ -10,6 +10,7 @@ export const site = {
 export const pages = [
   { path: "/", priority: 1 },
   { path: "/security", priority: 0.8 },
+  { path: "/blog", priority: 0.7 },
   { path: "/privacy", priority: 0.3 },
   { path: "/terms", priority: 0.3 },
 ];

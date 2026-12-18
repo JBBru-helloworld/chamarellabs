@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const columns = [
-  { title: "Explore", links: [["Demos", "/#demos"], ["Safety", "/#safety"], ["Services", "/#services"], ["FAQ", "/#faq"]] },
+  { title: "Explore", links: [["Demos", "/#demos"], ["Safety", "/#safety"], ["Services", "/#services"], ["Field notes", "/blog"], ["FAQ", "/#faq"]] },
   { title: "Company", links: [["About", "/#company"], ["Security", "/security"], ["LinkedIn", "https://www.linkedin.com/company/chamarel-labs"], ["hello@chamarellabs.com", "mailto:hello@chamarellabs.com"]] },
   { title: "Legal", links: [["Privacy notice", "/privacy"], ["Terms of use", "/terms"]] },
 ];

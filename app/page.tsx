@@ -7,6 +7,7 @@ import Safety from "@/components/Safety";
 import Services from "@/components/Services";
 import Company from "@/components/Company";
 import Faq from "@/components/Faq";
+import FieldNotes from "@/components/FieldNotes";
 import Contact from "@/components/Contact";
 import { faq } from "@/content/faq";
 import { jsonLd } from "@/lib/site";
@@ -31,6 +32,7 @@ export default function Home() {
         <Safety />
         <Services />
         <Company />
+        <FieldNotes />
         <Faq />
         <Contact />
       </main>

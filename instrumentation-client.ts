@@ -9,6 +9,7 @@ if (key) {
     defaults: "2026-08-30",
     cookieless_mode: "always",
     person_profiles: "never",
+    internal_or_test_user_hostname: null,
     respect_dnt: true,
     disable_session_recording: true,
     capture_pageleave: true,

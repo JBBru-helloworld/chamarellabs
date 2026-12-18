@@ -10,10 +10,10 @@ const links = [
   { href: "/#safety", label: "Safety" },
   { href: "/#services", label: "Services" },
   { href: "/#company", label: "Company" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/blog", label: "Field notes" },
 ];
 
-const mobileLinks = [...links, { href: "/security", label: "Security" }, { href: "/#contact", label: "Contact" }];
+const mobileLinks = [...links, { href: "/#faq", label: "FAQ" }, { href: "/security", label: "Security" }, { href: "/#contact", label: "Contact" }];
 const ease = [0.16, 1, 0.3, 1] as const;
 
 export default function Nav() {
