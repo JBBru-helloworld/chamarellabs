@@ -63,6 +63,8 @@ docs/strategy/        business strategy
 
 - `npm run dev`: local development
 - `npm run build && npm run lint`: must pass before any commit
+- `npm run preview`: build for Cloudflare and run the Worker locally
+- Deploys run from `.github/workflows/deploy.yml` on every push to main (lint, Cloudflare build, deploy). Cache Components stay off: the OpenNext adapter does not support them yet.
 
 ## Verify UI changes
 

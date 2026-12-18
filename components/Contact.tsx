@@ -44,7 +44,7 @@ export default function Contact() {
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="relative scroll-mt-0 overflow-hidden">
-      <Image src="/images/hero/hero-sky.png" alt="" fill sizes="100vw" className="object-cover object-[center_35%]" />
+      <Image src="/images/hero/hero-sky.webp" alt="" fill sizes="100vw" className="object-cover object-[center_35%]" />
       <div className="relative mx-auto grid max-w-7xl gap-12 px-6 py-28 md:grid-cols-[1fr_1fr] md:gap-20 md:px-10 md:py-40">
         <div>
           <h2 id="contact-title" className="max-w-[13ch] text-[clamp(2.5rem,5vw,4.5rem)] leading-[1.03]">

@@ -11,8 +11,6 @@ const nextConfig: NextConfig = {
     ];
   },
   skipTrailingSlashRedirect: true,
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     root: process.cwd(),
     rules: {

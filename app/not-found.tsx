@@ -10,7 +10,7 @@ export default function NotFound() {
     <>
       <Nav />
       <main className="relative grid min-h-svh place-items-center overflow-hidden px-6 text-center">
-        <Image src="/images/hero/hero-sky.png" alt="" fill sizes="100vw" className="object-cover object-[center_30%] opacity-90" />
+        <Image src="/images/hero/hero-sky.webp" alt="" fill sizes="100vw" className="object-cover object-[center_30%] opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-b from-paper via-paper/70 to-transparent" aria-hidden="true" />
         <div className="relative pb-24">
           <h1 className="mx-auto max-w-[14ch] text-[clamp(2.75rem,6vw,5rem)] leading-[1.02]">This page drifted off.</h1>

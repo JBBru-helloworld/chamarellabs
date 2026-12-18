@@ -1,0 +1,17 @@
+// Cloudflare Worker for chamarellabs.com, built with the OpenNext adapter.
+// Secrets (RESEND_API_KEY, TURNSTILE_SECRET_KEY, CONTACT_TO, CONTACT_FROM) live in Cloudflare, never here.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chamarellabs",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "chamarellabs" }],
+  // Resizes next/image requests at the edge (Cloudflare Images, free tier).
+  "images": { "binding": "IMAGES" },
+  "observability": { "enabled": true }
+}

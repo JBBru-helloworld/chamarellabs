@@ -53,7 +53,7 @@ export default function ExpandingSky() {
         <motion.div data-rm-static style={{ clipPath }} className="absolute inset-0 overflow-hidden">
           <motion.div data-rm-static style={{ scale }} className="absolute inset-0">
             <Image
-              src="/images/hero/hero-sky.png"
+              src="/images/hero/hero-sky.webp"
               alt=""
               fill
               priority

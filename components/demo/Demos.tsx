@@ -128,7 +128,7 @@ export default function Demos() {
         </div>
 
         <div className="relative overflow-hidden rounded-[14px] p-4 md:p-10">
-          <Image src="/images/hero/hero-sky.png" alt="" fill sizes="(min-width: 768px) 60vw, 100vw" className="object-cover object-[30%_20%]" />
+          <Image src="/images/hero/hero-sky.webp" alt="" fill sizes="(min-width: 768px) 60vw, 100vw" className="object-cover object-[30%_20%]" />
           <div className="relative flex h-[34rem] flex-col overflow-hidden rounded-[14px] bg-paper/90 shadow-float backdrop-blur-xl">
             <div className="flex items-center gap-3 border-b border-line px-5 py-3.5">
               <Image src="/brand/chamarel-mark.svg" alt="" width={20} height={20} />
