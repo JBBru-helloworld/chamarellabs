@@ -88,3 +88,34 @@ Match the exact pixel size, palette and cloud style of the previous image.
 ```
 
 After generating, send me the files and I will run them through `scripts/pixelate.py` to lock them to the same palette and pixel grid.
+
+## 3. Covers for the first six blog posts
+
+Paste the whole block below into one ChatGPT chat. It makes one cover per reply; type "next" for each of the rest. Save them as `brand/blog-covers/01.png` to `06.png`.
+
+```
+I need six blog cover illustrations for an AI consultancy in Mauritius. Make them one at a time, in order. After each one, wait for me to say "next".
+
+STYLE (identical for all six, so they look like one set of book covers):
+Detailed pixel art in the style of a 16-bit era landscape painting. Crisp square pixels clearly visible, no anti-aliasing or blur, limited palette of about 24 colours. Bright daylight, a vivid sky-blue sky with big, puffy white cumulus clouds shaded in soft blues and lavender, built from careful pixel clusters. Calm, optimistic, premium mood, like a beautifully drawn book cover. One clear subject, a strong horizon and generous sky in the top third. Mauritian setting and light. No text, letters, numbers, logos or brand names anywhere. No people in the foreground (tiny distant figures are fine). No border or frame. Landscape format, 1536 x 1024, with the main subject kept inside the central 4:3 area.
+
+1. Data protection rules for 2027:
+An old colonial stone archive building in Port Louis with tall open green shutters. Through the windows, rows of neatly labelled document boxes on wooden shelves. A large brass key rests on a stone windowsill in the foreground. Palm trees and a flag on the roof, clouds above.
+
+2. AI chips and why AI is getting cheaper:
+A vast landscape where the fields are giant green circuit boards laid out like sugar cane plots, with silver chips standing like small factories and glowing blue tracks running like roads. Volcanic Mauritian mountains on the horizon. A small truck carries a stack of shining silicon wafers along a track toward the sea.
+
+3. Recursive self-improvement:
+On a grassy cliff above a turquoise lagoon, a spiral tower shaped like a nautilus shell rises into the clouds. Small white robots on each level build the next, slightly larger level above them. Scaffolding at the top disappears into a cloud. Calm, curious, not threatening.
+
+4. AI inside your CRM:
+Inside a bright Mauritian covered market hall with iron arches and hanging baskets of fruit. Along one wall, a huge wooden cabinet of hundreds of small index-card drawers. A friendly white robot on a rolling ladder files cards, and thin coloured threads run from the drawers to the market stalls. Daylight and blue sky through the glass roof.
+
+5. How companies are really using AI:
+Port Louis harbour at mid-morning. Tall white automated cranes load colourful shipping containers onto a cargo ship, each crane with a small robot cabin. Neat stacks of containers in sky blue, white and ochre. The mountains behind the city and big clouds above.
+
+6. Prompt injection, the risk hiding in documents:
+A wooden jetty at a lagoon on a clear day. A delivered wooden crate of paper documents sits on the jetty, lid slightly open. A white lighthouse on the nearby headland shines a beam onto the crate, revealing a tiny wooden horse hidden among the papers. Calm water, clouds above.
+```
+
+**If a cover drifts from the set:** "Redo this one with exactly the same pixel size, palette and cloud style as cover 1."
