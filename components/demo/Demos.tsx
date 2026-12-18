@@ -9,6 +9,7 @@ import { MASK_DELAY, type Scenario } from "./types";
 import kyc from "@/content/demos/kyc.json";
 import guardrail from "@/content/demos/guardrail.json";
 import triage from "@/content/demos/triage.json";
+import { track } from "@/lib/track";
 
 const scenarios = [kyc, guardrail, triage] as Scenario[];
 const lengthOf = (s: Scenario) => s.events[s.events.length - 1].at + MASK_DELAY + 1500;
@@ -45,8 +46,13 @@ export default function Demos() {
     return () => cancelAnimationFrame(id);
   }, [playing, length]);
 
+  useEffect(() => {
+    if (done && !reduce) track("demo_completed", { demo: scenario.id });
+  }, [done, reduce, scenario.id]);
+
   const choose = (i: number) => {
     setIndex(i);
+    track("demo_selected", { demo: scenarios[i].id });
     setElapsed(reduce ? lengthOf(scenarios[i]) : 0);
     setPlaying(!reduce);
   };
@@ -96,7 +102,7 @@ export default function Demos() {
             {scenario.steps.map((s, i) => (
               <li key={s.name} className="border-t border-line last:border-b">
                 <button onClick={() => seek(i)} className="flex w-full items-baseline gap-4 py-5 text-left">
-                  <span className={`font-mono text-sm tabular-nums transition-colors duration-300 ${i === current ? "text-sky-700" : "text-ink-2/60"}`}>
+                  <span className={`font-mono text-sm tabular-nums transition-colors duration-300 ${i === current ? "text-sky-700" : "text-ink-2"}`}>
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="flex-1">

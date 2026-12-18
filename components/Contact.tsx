@@ -3,7 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
+import { track } from "@/lib/track";
 import { CheckCircle } from "@phosphor-icons/react";
 import { submitContact, type ContactState } from "@/app/actions/contact";
 
@@ -31,6 +32,15 @@ export default function Contact() {
   const [state, action, pending] = useActionState<ContactState, FormData>(submitContact, { ok: false, message: "" });
   const e = state.errors ?? {};
   const v = state.values ?? {};
+  const started = useRef(false);
+  const onFocus = () => {
+    if (started.current) return;
+    started.current = true;
+    track("contact_started");
+  };
+  useEffect(() => {
+    if (state.ok) track("contact_submitted");
+  }, [state.ok]);
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="relative scroll-mt-0 overflow-hidden">
@@ -53,7 +63,7 @@ export default function Contact() {
               <p className="font-display text-3xl leading-tight">{state.message}</p>
             </div>
           ) : (
-            <form action={action} className="flex flex-col gap-5" noValidate>
+            <form action={action} onFocus={onFocus} className="flex flex-col gap-5" noValidate>
               <div className="grid gap-5 sm:grid-cols-2">
                 <Field id="name" defaultValue={v.name} label="Name" autoComplete="name" required error={e.name} />
                 <Field id="company" defaultValue={v.company} label="Company" autoComplete="organization" required error={e.company} />

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useId, useState } from "react";
 import { faq } from "@/content/faq";
+import { track } from "@/lib/track";
 
 function PlusMinus({ open }: { open: boolean }) {
   return (
@@ -55,7 +56,10 @@ export default function Faq() {
                     id={`${base}-q${i}`}
                     aria-expanded={isOpen}
                     aria-controls={`${base}-a${i}`}
-                    onClick={() => setOpen(isOpen ? null : i)}
+                    onClick={() => {
+                      if (!isOpen) track("faq_opened", { question: item.q });
+                      setOpen(isOpen ? null : i);
+                    }}
                     className={`group flex w-full items-start justify-between gap-8 py-7 text-left transition-colors duration-500 ease-out-expo md:py-8 ${
                       dim ? "text-ink/45 hover:text-ink" : "text-ink"
                     }`}
