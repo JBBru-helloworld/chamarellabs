@@ -3,6 +3,7 @@ export const site = {
   name: "Chamarel Labs",
   email: "hello@chamarellabs.com",
   linkedin: "https://www.linkedin.com/company/chamarel-labs",
+  cal: "https://cal.com/chamarellabs",
   description:
     "Chamarel Labs builds AI workflows for management companies, fiduciaries and professional firms in Mauritius, with client data masked, every output evaluated and every action logged.",
 };

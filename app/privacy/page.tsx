@@ -32,7 +32,7 @@ const sections: LegalSection[] = [
   {
     title: "Who we share it with",
     body: [
-      "The website is hosted by Cloudflare. Your message is delivered to us by our email provider, Resend, the form check is also run by Cloudflare, and website measurements are processed by PostHog in the European Union. Each acts on our instructions and may process data outside Mauritius under appropriate safeguards.",
+      "The website is hosted by Cloudflare. Your message is delivered to us by our email provider, Resend, the form check is also run by Cloudflare, website measurements are processed by PostHog in the European Union, and if you book a call, Cal.com handles the booking and the details you enter there. Each acts on our instructions and may process data outside Mauritius under appropriate safeguards.",
     ],
   },
   {

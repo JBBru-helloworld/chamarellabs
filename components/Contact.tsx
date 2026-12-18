@@ -5,7 +5,8 @@ import Link from "next/link";
 import Script from "next/script";
 import { useActionState, useEffect, useRef } from "react";
 import { track } from "@/lib/track";
-import { CheckCircle } from "@phosphor-icons/react";
+import { CalendarBlank, CheckCircle } from "@phosphor-icons/react";
+import { site } from "@/lib/site";
 import { submitContact, type ContactState } from "@/app/actions/contact";
 
 const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
@@ -54,6 +55,19 @@ export default function Contact() {
             Tell us how your team works today. We will look for the one workflow where AI saves the most time, and the
             one place it carries the most risk.
           </p>
+          <p className="mt-8 text-ink/80">
+            Prefer to choose a time yourself?{" "}
+            <a
+              href={site.cal}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => track("booking_opened", { from: "contact_intro" })}
+              className="font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink"
+            >
+              Book directly on Cal.com
+            </a>
+            .
+          </p>
         </div>
 
         <div className="rounded-[14px] bg-paper p-7 shadow-float md:p-10">
@@ -61,6 +75,17 @@ export default function Contact() {
             <div className="flex min-h-[24rem] flex-col items-start justify-center gap-4" role="status">
               <CheckCircle weight="light" size={40} className="text-sky-700" aria-hidden="true" />
               <p className="font-display text-3xl leading-tight">{state.message}</p>
+              <p className="max-w-[36ch] text-ink-2">Rather not wait for our reply? Pick a time that suits you now.</p>
+              <a
+                href={site.cal}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => track("booking_opened", { from: "contact_success" })}
+                className="mt-2 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-medium text-paper transition-transform duration-200 ease-out-expo hover:scale-[1.03] active:scale-[0.98]"
+              >
+                <CalendarBlank weight="light" size={20} aria-hidden="true" />
+                Pick a time
+              </a>
             </div>
           ) : (
             <form action={action} onFocus={onFocus} className="flex flex-col gap-5" noValidate>

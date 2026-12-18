@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const columns = [
   { title: "Explore", links: [["Demos", "/#demos"], ["Safety", "/#safety"], ["Services", "/#services"], ["Field notes", "/blog"], ["FAQ", "/#faq"]] },
-  { title: "Company", links: [["About", "/#company"], ["Security", "/security"], ["LinkedIn", "https://www.linkedin.com/company/chamarel-labs"], ["hello@chamarellabs.com", "mailto:hello@chamarellabs.com"]] },
+  { title: "Company", links: [["About", "/#company"], ["Security", "/security"], ["LinkedIn", "https://www.linkedin.com/company/chamarel-labs"], ["Book a call", "https://cal.com/chamarellabs"], ["hello@chamarellabs.com", "mailto:hello@chamarellabs.com"]] },
   { title: "Legal", links: [["Privacy notice", "/privacy"], ["Terms of use", "/terms"]] },
 ];
 
@@ -21,7 +21,11 @@ export default function Footer() {
             <ul className="mt-5 flex flex-col gap-3.5">
               {c.links.map(([label, href]) => (
                 <li key={label}>
-                  <Link href={href} className="text-ink transition-colors duration-200 hover:text-sky-700">
+                  <Link
+                    href={href}
+                    {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="text-ink transition-colors duration-200 hover:text-sky-700"
+                  >
                     {label}
                   </Link>
                 </li>
