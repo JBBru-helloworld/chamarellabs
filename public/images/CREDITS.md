@@ -8,6 +8,7 @@
 | hero/azure-sky-over-verdant-mountain-peaks.png | Generated with ChatGPT (alternative) | 18 Dec 2026 |
 | hero/serene-tropical-mountain-panorama.png | Generated with ChatGPT (alternative) | 18 Dec 2026 |
 | hero/captivating-tropical-mountain-panorama.png | Generated with ChatGPT (alternative) | 18 Dec 2026 |
+| hero/hero-peak.webp (headline photo, 620 x 387) | Crop of captivating-tropical-mountain-panorama.png | 18 Dec 2026 |
 
 ## Blog covers
 

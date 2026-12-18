@@ -1,12 +1,21 @@
+import Image from "next/image";
 import Link from "next/link";
+import HeroApproval from "./HeroApproval";
 import Reveal from "./Reveal";
 
 export default function Hero() {
   return (
     <section className="px-6 pt-36 pb-14 text-center md:pt-40 md:pb-16">
       <Reveal>
-        <h1 className="mx-auto max-w-[14ch] text-[clamp(2.75rem,7.2vw,6rem)] leading-[1.02] tracking-[-0.025em]">
-          AI automation your compliance team can sign off on.
+        <h1 className="mx-auto max-w-[14ch] text-[clamp(2.75rem,7.2vw,6rem)] leading-[1.08] tracking-[-0.025em] md:max-w-[12.5em]">
+          AI automation{" "}
+          <span
+            aria-hidden="true"
+            className="relative mx-[0.06em] hidden h-[0.8em] w-[1.35em] translate-y-[-0.08em] overflow-hidden rounded-[0.16em] align-middle shadow-float md:inline-block"
+          >
+            <Image src="/images/hero/hero-peak.webp" alt="" fill sizes="140px" priority className="object-cover" />
+          </span>{" "}
+          your compliance team <HeroApproval /> can sign off on.
         </h1>
       </Reveal>
       <Reveal delay={0.12}>

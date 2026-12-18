@@ -51,7 +51,7 @@ export default function Nav() {
         <Link href="/" aria-label="Chamarel Labs, home" className="shrink-0" onClick={() => setOpen(false)}>
           <Image src="/brand/chamarel-lockup.svg" alt="Chamarel Labs" width={186} height={36} priority className="h-6 w-auto sm:h-7 md:h-9" />
         </Link>
-        <ul className="hidden items-center gap-10 text-[0.9375rem] text-ink-2 md:flex">
+        <ul className="hidden items-center gap-8 xl:gap-10 text-[0.9375rem] text-ink-2 lg:flex">
           {links.map((l) => (
             <li key={l.href}>
               <Link href={l.href} className="transition-colors duration-200 hover:text-ink">
@@ -74,7 +74,7 @@ export default function Nav() {
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
             onClick={() => setOpen((o) => !o)}
-            className="relative -mr-2 grid size-10 place-items-center md:hidden"
+            className="relative -mr-2 grid size-10 place-items-center lg:hidden"
           >
             <span aria-hidden="true" className="relative block h-3 w-5">
               <span
@@ -101,7 +101,7 @@ export default function Nav() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease }}
-            className="fixed inset-0 overflow-y-auto bg-paper px-6 pt-28 pb-10 md:hidden"
+            className="fixed inset-0 overflow-y-auto bg-paper px-6 pt-28 pb-10 lg:hidden"
           >
             <ul className="flex flex-col">
               {mobileLinks.map((l, i) => (
