@@ -8,7 +8,7 @@ const principles = [
   },
   {
     title: "Your people stay in charge",
-    body: "The AI prepares the work. A named person on your team approves anything that matters.",
+    body: "The AI prepares the work. Every decision that matters stays with your team.",
   },
   {
     title: "Fixed terms, plainly written",
@@ -40,8 +40,7 @@ export default function Company() {
               </li>
             ))}
           </ul>
-          <div className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-ink-2">Backed by an AI engineering expert with a background in fintech.</p>
+          <div className="mt-10">
             <a
               href="https://www.linkedin.com/company/chamarel-labs"
               target="_blank"

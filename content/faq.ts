@@ -2,7 +2,7 @@
 export const faq = [
   {
     q: "Where does our client data go?",
-    a: "Only to the model provider a workflow needs: Anthropic (Claude) or OpenAI, through their business APIs. Names, passport numbers and NIC numbers are masked before any text leaves your systems, so the model sees placeholders, not people.",
+    a: "Only to the model provider a workflow needs: Anthropic (Claude) or OpenAI, through their business APIs. Every identifier is masked inside your systems first, so the model reads about [PERSON_1], never your client.",
   },
   {
     q: "Does any of it leave Mauritius?",
@@ -18,7 +18,7 @@ export const faq = [
   },
   {
     q: "Who decides what the AI is allowed to do?",
-    a: "A named person on your team. Anything that leaves the building, such as an email, a filing or a change to a client record, waits for their approval. The AI drafts. Your people decide.",
+    a: "Someone you choose on your team. The AI drafts, and nothing reaches a client or a record until that person approves it.",
   },
   {
     q: "Will you sign our NDA?",

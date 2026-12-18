@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 const layers = [
   {
     name: "Masking",
-    body: "Names, passport numbers and NIC numbers are swapped for placeholders before any text reaches a model, and restored only inside your systems.",
+    body: "Client identifiers are swapped for placeholders before any text reaches a model, and restored only inside your systems.",
     tone: "bg-sky-100",
   },
   {
