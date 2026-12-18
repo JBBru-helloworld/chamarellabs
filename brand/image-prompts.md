@@ -91,7 +91,7 @@ After generating, send me the files and I will run them through `scripts/prepare
 
 ## 3. Covers for the first six blog posts
 
-Paste the whole block below into one ChatGPT chat. It makes one cover per reply; type "next" for each of the rest. Save them as `brand/blog-covers/01.png` to `06.png`.
+Paste the whole block below into one ChatGPT chat. It makes one cover per reply; type "next" for each of the rest. Save each as `brand/blog-covers/<post-slug>.png`, named after its post so browsers never show a stale cover.
 
 ```
 I need six blog cover illustrations for an AI consultancy in Mauritius. Make them one at a time, in order. After each one, wait for me to say "next".
