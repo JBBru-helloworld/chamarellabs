@@ -1,0 +1,27 @@
+{
+  "id": "kyc",
+  "tab": "KYC intake",
+  "title": "Onboarding a new client entity",
+  "steps": [
+    { "name": "Receive the pack", "body": "Documents arrive by email or upload, in English or French, scanned or digital." },
+    { "name": "Extract and mask", "body": "Fields are read from each document. Personal identifiers are masked before any model sees them." },
+    { "name": "Check", "body": "Names, dates and expiries are cross-checked. Anything unusual is flagged, never silently fixed." },
+    { "name": "Draft for approval", "body": "Follow-ups are drafted for a person to approve. Every step is logged." }
+  ],
+  "events": [
+    { "at": 300, "step": 0, "type": "file", "name": "passport_r_ramdin.pdf", "meta": "Passport, 2 pages" },
+    { "at": 800, "step": 0, "type": "file", "name": "utility_bill_ceb.pdf", "meta": "Utility bill, 1 page" },
+    { "at": 1300, "step": 0, "type": "file", "name": "justificatif_domicile.pdf", "meta": "Proof of address, French" },
+    { "at": 1800, "step": 0, "type": "file", "name": "certificate_incorporation.pdf", "meta": "Company record, 3 pages" },
+    { "at": 2900, "step": 1, "type": "field", "label": "Full name", "value": "Rajesh Ramdin" },
+    { "at": 3400, "step": 1, "type": "field", "label": "Passport number", "value": "MU4471 8821", "masked": "Masked ending 8821" },
+    { "at": 3900, "step": 1, "type": "field", "label": "NIC number", "value": "R140381 2300457", "masked": "Masked ending 0457" },
+    { "at": 4400, "step": 1, "type": "field", "label": "Address", "value": "Royal Road, Curepipe" },
+    { "at": 4900, "step": 1, "type": "field", "label": "Company", "value": "Bel Ombre Holdings Ltd" },
+    { "at": 6000, "step": 2, "type": "check", "status": "pass", "label": "Passport valid until March 2031" },
+    { "at": 6600, "step": 2, "type": "check", "status": "pass", "label": "Name matches across all four documents" },
+    { "at": 7200, "step": 2, "type": "check", "status": "flag", "label": "Utility bill dated 2 August 2026, older than three months" },
+    { "at": 8400, "step": 3, "type": "draft", "to": "Mr R. Ramdin", "body": "Thank you for your documents. Your utility bill is dated 2 August 2026, which is more than three months ago. Could you send one issued within the last three months? We will then complete your onboarding." },
+    { "at": 9600, "step": 3, "type": "log", "text": "32 fields extracted, 2 masked, 1 flag, awaiting approval" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "triage",
+  "tab": "Inbox triage",
+  "title": "Sorting the shared inbox",
+  "steps": [
+    { "name": "Read", "body": "Every new message in the shared inbox is read, in English or French." },
+    { "name": "Classify", "body": "Each message is sorted by what the client needs and how urgent it is." },
+    { "name": "Route", "body": "It goes to the right person, with the client record already attached." },
+    { "name": "Draft replies", "body": "Routine replies are drafted in the client's own language, ready to approve." }
+  ],
+  "events": [
+    { "at": 300, "step": 0, "type": "message", "from": "A. Dupont, Tamarin Capital", "text": "Bonjour, pourriez-vous nous envoyer le certificat d'incorporation de notre société ?" },
+    { "at": 1000, "step": 0, "type": "message", "from": "K. Naidoo, Moka Ventures", "text": "Our auditors need the March board minutes by Friday, please." },
+    { "at": 1700, "step": 0, "type": "message", "from": "S. Li, Flic en Flac Trading", "text": "Please update our registered address to Ebène from next month." },
+    { "at": 2900, "step": 1, "type": "check", "status": "pass", "label": "Tamarin Capital: document request, French, routine" },
+    { "at": 3400, "step": 1, "type": "check", "status": "flag", "label": "Moka Ventures: audit deadline, due Friday" },
+    { "at": 3900, "step": 1, "type": "check", "status": "flag", "label": "Flic en Flac Trading: change of address, needs updated KYC" },
+    { "at": 5100, "step": 2, "type": "log", "text": "Routed: Corporate Secretarial (2), Compliance (1)" },
+    { "at": 6200, "step": 3, "type": "draft", "to": "Mme A. Dupont", "body": "Bonjour Madame Dupont, nous vous remercions de votre message. Vous trouverez ci-joint le certificat d'incorporation de Tamarin Capital Ltd. Nous restons à votre disposition." },
+    { "at": 7600, "step": 3, "type": "log", "text": "3 messages handled, 1 reply drafted, 2 tasks created" }
+  ]
+}
