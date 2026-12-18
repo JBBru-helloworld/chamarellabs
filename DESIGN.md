@@ -82,7 +82,6 @@ The motion is in Apple's register: slow, weighted, confident.
 - **Easing:** exponential ease-out, `cubic-bezier(0.16, 1, 0.3, 1)`.
 - **Durations:** 600 to 900ms for reveals, 200ms for hover.
 - **Signature moment:** the expanding sky. A rounded photograph grows to full bleed as the visitor scrolls, with agent message cards rising over it (Motion `useScroll` and `useTransform`).
-- **Water trail:** on the expanding sky only, the cursor leaves a soft liquid ripple in the photograph (`components/WaterImage.tsx`, raw WebGL flow map). Mouse and trackpad only; off on touch screens and with reduced motion, where the plain photo shows. Never on text or on more than one image per page.
 - **Demo player:** scripted timelines with typing, document scanning, PII redaction wiping across text and a guardrail block.
 - **Section reveals:** subtle and varied by content; no identical fade-up on every section.
 - **Smooth scroll:** Lenis.
