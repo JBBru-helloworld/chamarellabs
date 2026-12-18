@@ -13,5 +13,10 @@
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "chamarellabs" }],
   // Resizes next/image requests at the edge (Cloudflare Images, free tier).
   "images": { "binding": "IMAGES" },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Cloudflare creates the DNS records and certificates for these.
+  "routes": [
+    { "pattern": "chamarellabs.com", "custom_domain": true },
+    { "pattern": "www.chamarellabs.com", "custom_domain": true }
+  ]
 }
