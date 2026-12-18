@@ -30,11 +30,8 @@ const commitments = [
 ];
 
 const processors = [
-  ["Anthropic", "Model provider (Claude), for client workflows", "United States"],
-  ["OpenAI", "Model provider (GPT), for client workflows", "United States"],
-  ["Vercel", "Hosts this website", "Global network"],
-  ["Resend", "Delivers messages sent through our contact form", "United States"],
-  ["Cloudflare", "Checks that a person is submitting the contact form", "Global network"],
+  ["Anthropic", "Claude models, through the business API", "United States"],
+  ["OpenAI", "GPT models, through the business API", "United States"],
 ];
 
 export default function Security() {
@@ -110,14 +107,18 @@ retention   Masked record kept 7 years, per client policy`}
         <section aria-labelledby="proc-title" className="bg-mist">
           <div className="mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-32">
             <h2 id="proc-title" className="text-[clamp(2rem,3.6vw,3rem)] leading-[1.08]">
-              Who else touches data.
+              Who processes client data.
             </h2>
+            <p className="mt-5 max-w-[56ch] text-ink-2">
+              Two companies, chosen per workflow, and they only ever receive masked text. Neither trains on business API data
+              by default, and we request zero data retention where the provider approves it.
+            </p>
             <div className="mt-12 overflow-x-auto">
               <table className="w-full min-w-[36rem] text-left">
                 <thead className="text-sm text-ink-2">
                   <tr>
                     <th scope="col" className="pb-4 font-normal">Provider</th>
-                    <th scope="col" className="pb-4 font-normal">What it does</th>
+                    <th scope="col" className="pb-4 font-normal">What we use</th>
                     <th scope="col" className="pb-4 font-normal">Where</th>
                   </tr>
                 </thead>
@@ -132,6 +133,14 @@ retention   Masked record kept 7 years, per client policy`}
                 </tbody>
               </table>
             </div>
+            <p className="mt-10 max-w-[60ch] text-sm text-ink-2">
+              This website uses separate providers for hosting, email and visitor analytics. They never see client data. They are
+              listed in our{" "}
+              <Link href="/privacy" className="text-sky-700 underline decoration-sky-700/30 underline-offset-4 hover:decoration-sky-700">
+                privacy notice
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

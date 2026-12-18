@@ -35,7 +35,7 @@ The marketing site and brand for Chamarel Labs, a Mauritius-based studio that bu
 - **Icons:** `@phosphor-icons/react`.
 - **Contact form:** Next.js server action, Cloudflare Turnstile and a honeypot field, Resend for email. Secrets live in `.env.local` only, never committed.
 - **Blog:** MDX files in `content/blog/`.
-- **Hosting:** Vercel.
+- **Hosting:** Cloudflare (Workers, via the OpenNext adapter). The domain and Turnstile are on Cloudflare too.
 
 Keep dependencies to this list. Ask before adding another.
 

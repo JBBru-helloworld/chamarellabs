@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-delegated: Next.js (App Router, React, TypeScript) with Tailwind CSS v4 and Motion. The founder asked for React or similar, and wants Apple-grade animation. Next.js gives static pages plus one server action for the contact form. Hosted on Vercel at chamarellabs.com.
+delegated: Next.js (App Router, React, TypeScript) with Tailwind CSS v4 and Motion. The founder asked for React or similar, and wants Apple-grade animation. Next.js gives static pages plus one server action for the contact form. Hosted on Cloudflare at chamarellabs.com.
 
 ## Users
 
