@@ -43,3 +43,6 @@ next-env.d.ts
 
 # internal strategy (prices, plans): never push, the repo is public
 /docs/strategy/
+
+# local caches
+/.cache/
