@@ -13,7 +13,7 @@ export default function BookCard({ post, priority = false }: { post: Post; prior
           fill
           priority={priority}
           sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
-          className="object-cover [image-rendering:pixelated] transition-transform duration-[1200ms] ease-out-expo group-hover:scale-[1.04]"
+          className="object-cover transition-transform duration-[1200ms] ease-out-expo group-hover:scale-[1.04]"
         />
         <span aria-hidden="true" className="absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-ink/25 via-ink/5 to-transparent" />
         <span aria-hidden="true" className="absolute inset-y-0 left-3 w-px bg-paper/30" />

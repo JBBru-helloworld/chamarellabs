@@ -86,7 +86,7 @@ async function PostBody({ params }: { params: Promise<{ slug: string }> }) {
         </header>
         <div className="mx-auto mt-14 max-w-5xl px-6 md:mt-20">
           <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-sky-100">
-            <Image src={post.cover} alt={post.coverAlt} fill priority sizes="(min-width: 1024px) 64rem, 100vw" className="object-cover [image-rendering:pixelated]" />
+            <Image src={post.cover} alt={post.coverAlt} fill priority sizes="(min-width: 1024px) 64rem, 100vw" className="object-cover" />
           </div>
         </div>
         <article className="mx-auto max-w-[68ch] px-6 pt-10 pb-20 md:pt-14">

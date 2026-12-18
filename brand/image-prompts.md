@@ -87,7 +87,7 @@ Detailed pixel art illustration in the style of a 16-bit era landscape painting,
 Match the exact pixel size, palette and cloud style of the previous image.
 ```
 
-After generating, send me the files and I will run them through `scripts/pixelate.py` to lock them to the same palette and pixel grid.
+After generating, send me the files and I will run them through `scripts/prepare-covers.py` to crop and upscale them.
 
 ## 3. Covers for the first six blog posts
 

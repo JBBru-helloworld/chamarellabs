@@ -90,7 +90,7 @@ The motion is in Apple's register: slow, weighted, confident.
 ## Imagery
 
 - **Photography:** real sky, cloud and Mauritian landscape photography (Chamarel, Le Morne, the south-west coast). Record each image's licence and source in `public/images/CREDITS.md`.
-- **Blog covers:** pixel-art scenes of Mauritius, in the book-card style from the founder's reference. Generated externally, then palette-quantised and pixelated with `scripts/pixelate.py`.
+- **Blog covers:** pixel-art scenes of Mauritius, in the book-card style from the founder's reference. Generated externally, then cropped to 4:3 and upscaled with Real-ESRGAN via `scripts/prepare-covers.py`. Never shown with hard pixelated scaling.
 - **No** stock photos of people in suits, robot hands, glowing brains or abstract node graphs.
 
 ## Components and patterns

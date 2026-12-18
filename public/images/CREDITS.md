@@ -11,4 +11,4 @@
 
 ## Blog covers
 
-`public/images/blog/01.webp` to `06.webp`: generated with ChatGPT, 18 December 2026, then pixelated with `scripts/pixelate.py`. Originals in `brand/blog-covers/`.
+`public/images/blog/01.webp` to `06.webp`: generated with ChatGPT, 18 December 2026, then upscaled with Real-ESRGAN via `scripts/prepare-covers.py`. Originals in `brand/blog-covers/`.

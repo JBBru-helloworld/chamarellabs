@@ -49,7 +49,7 @@ content/demos/*.json  deterministic demo timelines
 content/blog/*.mdx    blog posts
 brand/                logo SVGs, guidelines
 public/images/        photography with CREDITS.md
-scripts/pixelate.py   blog cover post-processing
+scripts/prepare-covers.py  blog cover crop and upscale
 docs/strategy/        business strategy
 ```
 
