@@ -7,13 +7,20 @@ export default function Hero() {
   return (
     <section className="px-6 pt-36 pb-14 text-center md:pt-40 md:pb-16">
       <Reveal>
-        <h1 className="mx-auto max-w-[14ch] text-[clamp(2.75rem,7.2vw,6rem)] leading-[1.08] tracking-[-0.025em] md:max-w-[12.5em]">
+        <h1 aria-label="AI automation your compliance team can sign off on." className="mx-auto max-w-[14ch] text-[clamp(2.75rem,7.2vw,6rem)] leading-[1.08] tracking-[-0.025em] md:max-w-[12.5em]">
           AI automation{" "}
           <span
             aria-hidden="true"
-            className="relative mx-[0.06em] hidden h-[0.8em] w-[1.35em] translate-y-[-0.08em] overflow-hidden rounded-[0.16em] align-middle shadow-float md:inline-block"
+            className="group relative mx-[0.06em] hidden h-[0.8em] w-[1.35em] translate-y-[-0.08em] overflow-hidden rounded-[0.16em] align-middle shadow-float transition-[translate,rotate,box-shadow] duration-700 ease-out-expo md:inline-block motion-safe:hover:-translate-y-[0.14em] motion-safe:hover:-rotate-2 motion-safe:hover:shadow-[0_24px_48px_-16px_rgb(10_11_13/0.28)]"
           >
-            <Image src="/images/hero/hero-peak.webp" alt="" fill sizes="140px" priority className="object-cover" />
+            <Image
+              src="/images/hero/hero-peak.webp"
+              alt=""
+              fill
+              sizes="140px"
+              priority
+              className="object-cover transition-transform duration-[1400ms] ease-out-expo motion-safe:group-hover:translate-x-[-6%] motion-safe:group-hover:scale-[1.22]"
+            />
           </span>{" "}
           your compliance team <HeroApproval /> can sign off on.
         </h1>
