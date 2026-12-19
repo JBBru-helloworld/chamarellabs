@@ -11,7 +11,7 @@ export default function Hero() {
           AI automation{" "}
           <span
             aria-hidden="true"
-            className="group relative mx-[0.06em] hidden h-[0.8em] w-[1.35em] translate-y-[-0.08em] overflow-hidden rounded-[0.16em] align-middle shadow-float transition-[translate,rotate,box-shadow] duration-700 ease-out-expo md:inline-block motion-safe:hover:-translate-y-[0.14em] motion-safe:hover:-rotate-2 motion-safe:hover:shadow-[0_24px_48px_-16px_rgb(10_11_13/0.28)]"
+            className="group relative mx-[0.06em] h-[0.8em] w-[1.35em] translate-y-[-0.08em] overflow-hidden rounded-[0.16em] align-middle shadow-float transition-[translate,rotate,box-shadow] duration-700 ease-out-expo inline-block motion-safe:hover:-translate-y-[0.14em] motion-safe:hover:-rotate-2 motion-safe:hover:shadow-[0_24px_48px_-16px_rgb(10_11_13/0.28)]"
           >
             <Image
               src="/images/hero/hero-peak.webp"

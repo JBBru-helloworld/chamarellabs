@@ -64,13 +64,13 @@ export default function Contact() {
               onClick={() => track("booking_opened", { from: "contact_intro" })}
               className="font-medium text-ink underline decoration-ink/30 underline-offset-4 transition-colors duration-200 hover:decoration-ink"
             >
-              Book directly on Cal.com
+              Book a call with the founder
             </a>
             .
           </p>
         </div>
 
-        <div className="rounded-[14px] bg-paper p-7 shadow-float md:p-10">
+        <div className="rounded-[14px] bg-paper p-5 shadow-float sm:p-7 md:p-10">
           {state.ok ? (
             <div className="flex min-h-[24rem] flex-col items-start justify-center gap-4" role="status">
               <CheckCircle weight="light" size={40} className="text-sky-700" aria-hidden="true" />
@@ -118,7 +118,7 @@ export default function Contact() {
               {siteKey && (
                 <>
                   <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer />
-                  <div className="cf-turnstile" data-sitekey={siteKey} data-theme="light" />
+                  <div className="cf-turnstile" data-sitekey={siteKey} data-theme="light" data-appearance="interaction-only" />
                 </>
               )}
               <div className="mt-2 flex flex-wrap items-center gap-5">

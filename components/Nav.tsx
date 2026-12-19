@@ -42,56 +42,59 @@ export default function Nav() {
   const solid = scrolled && !open;
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-out-expo ${
-        solid ? "bg-paper/80 shadow-[0_1px_0_var(--color-line)] backdrop-blur-xl" : "bg-transparent"
-      }`}
-    >
-      <nav aria-label="Main" className="relative z-10 mx-auto flex h-18 max-w-7xl items-center justify-between px-6 md:px-10">
-        <Link href="/" aria-label="Chamarel Labs, home" className="shrink-0" onClick={() => setOpen(false)}>
-          <Image src="/brand/chamarel-lockup.svg" alt="Chamarel Labs" width={186} height={36} priority className="h-6 w-auto sm:h-7 md:h-9" />
-        </Link>
-        <ul className="hidden items-center gap-8 xl:gap-10 text-[0.9375rem] text-ink-2 lg:flex">
-          {links.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} className="transition-colors duration-200 hover:text-ink">
-                {l.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <div className="flex items-center gap-2">
-          <Link
-            href="/#contact"
-            onClick={() => setOpen(false)}
-            className="whitespace-nowrap rounded-full bg-ink px-4 py-2 text-sm font-medium text-paper transition-transform duration-200 ease-out-expo hover:scale-[1.03] active:scale-[0.98] md:px-5 md:py-2.5 md:text-[0.9375rem]"
-          >
-            Book a review
+    <>
+      <header
+        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-out-expo ${
+          solid ? "bg-paper/80 shadow-[0_1px_0_var(--color-line)] backdrop-blur-xl" : "bg-transparent"
+        }`}
+      >
+        <nav aria-label="Main" className="relative z-10 mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-6 md:px-10">
+          <Link href="/" aria-label="Chamarel Labs, home" className="shrink-0" onClick={() => setOpen(false)}>
+            <Image src="/brand/chamarel-lockup.svg" alt="Chamarel Labs" width={186} height={36} priority className="h-5 w-auto sm:h-7 md:h-9" />
           </Link>
-          <button
-            type="button"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
-            onClick={() => setOpen((o) => !o)}
-            className="relative -mr-2 grid size-10 place-items-center lg:hidden"
-          >
-            <span aria-hidden="true" className="relative block h-3 w-5">
-              <span
-                className={`absolute left-0 h-px w-full bg-ink transition-all duration-500 ease-out-expo ${
-                  open ? "top-1/2 rotate-45" : "top-0"
-                }`}
-              />
-              <span
-                className={`absolute left-0 h-px w-full bg-ink transition-all duration-500 ease-out-expo ${
-                  open ? "top-1/2 -rotate-45" : "top-full"
-                }`}
-              />
-            </span>
-          </button>
-        </div>
-      </nav>
+          <ul className="hidden items-center gap-8 xl:gap-10 text-[0.9375rem] text-ink-2 lg:flex">
+            {links.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="transition-colors duration-200 hover:text-ink">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="flex items-center gap-2">
+            <Link
+              href="/#contact"
+              onClick={() => setOpen(false)}
+              className="whitespace-nowrap rounded-full bg-ink px-4 py-2 text-sm font-medium text-paper transition-transform duration-200 ease-out-expo hover:scale-[1.03] active:scale-[0.98] md:px-5 md:py-2.5 md:text-[0.9375rem]"
+            >
+              Book a review
+            </Link>
+            <button
+              type="button"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              aria-label={open ? "Close menu" : "Open menu"}
+              onClick={() => setOpen((o) => !o)}
+              className="relative -mr-2 grid size-10 place-items-center lg:hidden"
+            >
+              <span aria-hidden="true" className="relative block h-3 w-5">
+                <span
+                  className={`absolute left-0 h-px w-full bg-ink transition-all duration-500 ease-out-expo ${
+                    open ? "top-1/2 rotate-45" : "top-0"
+                  }`}
+                />
+                <span
+                  className={`absolute left-0 h-px w-full bg-ink transition-all duration-500 ease-out-expo ${
+                    open ? "top-1/2 -rotate-45" : "top-full"
+                  }`}
+                />
+              </span>
+            </button>
+          </div>
+        </nav>
+      </header>
 
+      {/* Outside the header: its backdrop-filter would make it the containing block for this fixed menu. */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -101,7 +104,7 @@ export default function Nav() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease }}
-            className="fixed inset-0 overflow-y-auto bg-paper px-6 pt-28 pb-10 lg:hidden"
+            className="fixed inset-0 z-40 overflow-y-auto bg-paper px-6 pt-28 pb-10 lg:hidden"
           >
             <ul className="flex flex-col">
               {mobileLinks.map((l, i) => (
@@ -127,6 +130,6 @@ export default function Nav() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }

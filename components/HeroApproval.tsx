@@ -23,16 +23,16 @@ export default function HeroApproval() {
   return (
     <span
       aria-hidden="true"
-      className="mx-[0.12em] hidden h-[0.8em] translate-y-[-0.08em] flex-col items-start justify-center gap-[0.05em] text-left rounded-[0.16em] border border-line bg-paper px-[0.22em] align-middle font-sans tracking-normal shadow-float md:inline-flex"
+      className="mx-[0.12em] inline-flex h-[0.8em] translate-y-[-0.08em] flex-col items-start justify-center gap-[0.05em] text-left rounded-[0.16em] border border-line bg-paper px-[0.22em] align-middle font-sans tracking-normal shadow-float"
     >
-      <span className="text-[0.16em] leading-none font-medium text-ink">Follow-up email</span>
+      <span className="text-[0.2em] md:text-[0.16em] leading-none font-medium text-ink">Follow-up email</span>
       {/* Both states share one grid cell, so the card is sized for the longer line from the first frame. */}
       <span className="grid overflow-hidden">
         <motion.span
           initial={false}
           animate={done ? { y: "-100%", opacity: 0 } : { y: 0, opacity: 1 }}
           transition={{ duration: 0.7, ease }}
-          className="col-start-1 row-start-1 flex items-center gap-[0.3em] text-[0.16em] leading-[1.25] whitespace-nowrap text-ink-2"
+          className="col-start-1 row-start-1 flex items-center gap-[0.3em] text-[0.2em] md:text-[0.16em] leading-[1.25] whitespace-nowrap text-ink-2"
         >
           <Clock weight="light" className="size-[1.1em]" />
           Awaiting review
@@ -41,7 +41,7 @@ export default function HeroApproval() {
           initial={false}
           animate={done ? { y: 0, opacity: 1 } : { y: "100%", opacity: 0 }}
           transition={{ duration: 0.7, ease }}
-          className="col-start-1 row-start-1 flex items-center gap-[0.3em] text-[0.16em] leading-[1.25] whitespace-nowrap text-sky-700"
+          className="col-start-1 row-start-1 flex items-center gap-[0.3em] text-[0.2em] md:text-[0.16em] leading-[1.25] whitespace-nowrap text-sky-700"
         >
           <Check weight="light" className="size-[1.1em]" />
           Approved by your team
